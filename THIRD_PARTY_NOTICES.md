@@ -1,0 +1,70 @@
+# Third-party notices
+
+## Privacy-Toggle
+
+OneTap's mic toggle, camera helper service (`helper/`), its named-pipe protocol and the
+camera blocker handling are ported from Privacy-Toggle
+(https://github.com/azahinhasan/Privacy-Toggle), used under the MIT License:
+
+```
+MIT License
+
+Copyright (c) 2026 azahinhasan
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.
+```
+
+## ONNX Runtime and ort
+
+`onetap-vocals` statically links ONNX Runtime (MIT, Microsoft) through the `ort` crate
+(MIT or Apache-2.0, pyke.io), and uses the DirectML that ships with Windows.
+
+## UVR-MDX-NET-Voc_FT
+
+The vocal separation model comes from the Ultimate Vocal Remover project
+(<https://github.com/Anjok07/ultimatevocalremovergui>, code under MIT), downloaded from
+<https://github.com/TRvlvr/model_repo>. That repository publishes no separate licence for
+the model weights. Confirm the terms with the authors before selling OneTap.
+
+## Bricolage Grotesque
+
+Heading typeface by Mathieu Triay, SIL Open Font License 1.1.
+
+## yt-dlp and Deno
+
+The Downloads page fetches, on first use, [yt-dlp](https://github.com/yt-dlp/yt-dlp)
+(The Unlicense, public domain) and [Deno](https://github.com/denoland/deno) (MIT) from their
+GitHub releases. They are not shipped in the installer.
+
+## aria2
+
+File and torrent downloads use [aria2](https://github.com/aria2/aria2) 1.37.0 (GPL-2.0-or-later,
+with the OpenSSL exception), fetched on first use from its GitHub release and checked against a
+pinned SHA-256. It runs as a separate program; it is not shipped in the installer.
+
+## SVT-AV1 and dav1d
+
+"Make smaller" encodes with SVT-AV1 (BSD 3-Clause Clear, with the Alliance for Open Media
+patent licence) and plays AV1 with dav1d (BSD 2-Clause), both inside the FFmpeg build below.
+
+## FFmpeg
+
+The installer bundles an LGPL build of FFmpeg (`ffmpeg.exe`, run as a separate process).
+FFmpeg is licensed under the GNU Lesser General Public License v3; source code is available
+from https://ffmpeg.org and the build used is https://github.com/BtbN/FFmpeg-Builds.
