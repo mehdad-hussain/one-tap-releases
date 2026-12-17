@@ -1,6 +1,6 @@
 # OneTap features
 
-What the app does in the current build (0.1.8). The [README](../README.md) is the guide
+What the app does in the current build (0.2.1, browser extension 1.2.0). The [README](../README.md) is the guide
 for people installing it. This page is the feature list those docs are written from.
 
 OneTap is a Windows tray app. Closing the window leaves it running. Quit from the tray
@@ -84,19 +84,57 @@ AV1, same resolution. The original is not changed. Several files queue, with pro
 Cancel. This is separate from "make screen recordings smaller", which runs on new screen
 recordings by itself.
 
+## Shield
+
+Covers people in pictures and videos. Porda AI's model (YOLOv4-tiny, male/female),
+converted to ONNX, runs on this PC: nothing is sent.
+
+| Feature | What it does |
+|---|---|
+| On screen | Copies each monitor, finds people, and draws covers in a click-through window over them, in any program. 65 ms between checks while people are on screen, 500 ms after 10 s with nobody. Monitors without a watched program are skipped. |
+| Who | Women (default), men, or both. |
+| Look | Blur, mosaic, background colour, black, white, or a colour you pick. Rounded corners. Covers are 8 % bigger than the person. |
+| Sensitivity | The lowest model score that counts as a person, 1 to 99 (default 25). |
+| Programs | Only in listed programs (browsers and video players by default), everywhere except listed programs, or the whole screen. Pick from the programs open now. |
+| Switch | The Shield page, `Ctrl+Alt+B`, or the tray. The page shows whether it runs on the graphics card or the processor. |
+| Recordings | Covers are left out of screenshots and screen recordings. |
+| Browser | The extension covers pictures (a covered copy replaces the picture), SVG pictures and videos (covers laid over them) on web pages. Pictures stay blurred until checked. OneTap finds the people; when it isn't running, the extension runs the model itself. Per-site off, its own thresholds (pictures 40, videos 55) and cover style for pictures and videos, whole-picture blur, hide all pictures. |
+| Tidy pages | Extension switches, off by default: hide short videos (YouTube Shorts, Facebook and Instagram Reels), hide ads (YouTube, Facebook, Instagram), clean the Facebook feed (suggested posts, people you may know). |
+
+Limits: the model misses some people and sometimes gets the gender wrong, more in small
+or blurry video. Video covers trail by one check. A cross-site video a page can't read is
+blurred whole. Facebook and Instagram rules use the English page text.
+
+## Music remover (browser extension)
+
+Removes the music from YouTube videos as they play and keeps the voices. It is part of
+the browser extension, and is off until you turn on **Remove music on YouTube** in the
+extension's popup.
+
+| Feature | What it does |
+|---|---|
+| Where | `youtube.com`, in Chrome and Edge. The sound is taken as the page receives it, so nothing is downloaded twice. |
+| When | On every video, or only when you press the note button in the player. The same button brings the original sound back for that video. |
+| With the app | When OneTap is running and paired, its vocals model removes the music on the graphics card, for better voices. The popup says which one is working. |
+| Without the app | The browser removes the music by itself (Spleeter, 2 stems). It also fills in while the graphics card is busy with a recording or a download. |
+| Start | Each video waits a moment at the start, and holds instead of letting music through when the next part isn't ready. Speed changes keep the pitch. |
+| Privacy | The audio is used on this PC only. It is never saved or uploaded. |
+
+Based on [Musicless](https://github.com/ieasybooks/musicless) (MIT).
+
 ## Downloads
 
 Saved under `Downloads\OneTap` unless you pick another folder.
 
 | Kind | What it does |
 |---|---|
-| YouTube | A video or a playlist, as MP4 at 1080p, 720p or 480p, or as MP3. A playlist lists its videos to tick. Each video is its own download, tried up to 3 times. Play inside OneTap. yt-dlp and Deno (about 60 MB) are fetched the first time, checked against their published SHA-256, and yt-dlp updates itself at most once a day. Only YouTube links are accepted. |
+| YouTube | A video or a playlist, as MP4 from 360p up to 4K, or as MP3 or M4A sound only. If a video has no such quality, the best one below it is saved. A playlist lists its videos to tick. Each video is its own download, tried up to 3 times. Play inside OneTap. yt-dlp and Deno (about 60 MB) are fetched the first time, checked against their published SHA-256, and yt-dlp updates itself at most once a day. Only YouTube links are accepted. |
 | Files | `http`, `https` or `ftp`. Several connections, pause, resume, retry. An optional checksum (MD5, SHA-1 or SHA-256). |
 | Torrents | Magnet links and `.torrent` files. |
 | Queue | A limit on how many run at once, a speed cap, and Cancel. |
 | Sort | Finished files can go into Video, Music, Compressed, Documents, Programs or Pictures. |
 | Clipboard | Copy a file link or a magnet and OneTap offers to download it. |
-| Browser | A Chrome or Edge extension, loaded unpacked from the folder in Settings. Pair it with the code OneTap shows. It adds **Download with OneTap** and can catch browser downloads. |
+| Browser | A Chrome or Edge extension, loaded unpacked from the folder in Settings. Pair it with the code OneTap shows. It adds **Download with OneTap** and can catch browser downloads. The same extension carries the Shield and the music remover. |
 | Virus check | Off, Microsoft Defender, or another scanner's command line. |
 
 Download only what you have the right to save.
@@ -134,5 +172,5 @@ come from something said in a meeting.
 |---|---|
 | Video, screenshots, notes, the library database | Compressed audio of a recording you send for a transcript |
 | Vocals-only processing | A dictation clip, to the Gemini or Groq account you chose, then discarded |
-| Compress | The download itself, when you download a file |
+| Compress, the Shield (screen and browser) and the music remover | The download itself, when you download a file |
 | API keys (Credential Manager) | Summary text, to the summary provider, after a transcript exists |

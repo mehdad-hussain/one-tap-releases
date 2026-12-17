@@ -32,8 +32,33 @@ SOFTWARE.
 
 ## ONNX Runtime and ort
 
-`onetap-vocals` statically links ONNX Runtime (MIT, Microsoft) through the `ort` crate
-(MIT or Apache-2.0, pyke.io), and uses the DirectML that ships with Windows.
+`onetap-vocals` and `onetap-shield` statically link ONNX Runtime (MIT, Microsoft) through
+the `ort` crate (MIT or Apache-2.0, pyke.io), and use the DirectML that ships with
+Windows. The browser extension ships ONNX Runtime Web (`browser-extension/ort/`, MIT,
+Microsoft).
+
+## Porda AI model
+
+The Shield's people finder (`porda.onnx`) is the Porda AI model by hijam-git
+(<https://github.com/hijam-git/Porda-AI>, commit `4e6ddce`), YOLOv4-tiny weights
+`porda-19200-lr-0005-909.weights` and `pordav4x3.cfg`, converted to ONNX by
+`shield/tools/darknet2onnx.py` without changing the weights. It is licensed under the GNU
+Affero General Public License v3.0 (<https://www.gnu.org/licenses/agpl-3.0.html>).
+OneTap uses none of Porda AI's code.
+
+## Musicless, Spleeter and SoundTouch JS (the music remover)
+
+The browser extension's music remover (`browser-extension/music/`) is Musicless by
+الكتب المُيسّرة (<https://github.com/ieasybooks/musicless>, commit `8c66d98`), MIT License.
+The licence texts are in `music/licenses/`, and the changes OneTap made are listed in
+`music/SOURCE.md`.
+
+- **Spleeter 2-stem model** (`music/model/spleeter-2stems.onnx`): by Deezer, MIT License.
+  It is built from sherpa-onnx's ONNX export (<https://github.com/k2-fsa/sherpa-onnx>)
+  by `scripts/spleeter-mask.py`.
+- **SoundTouch JS** (`music/third_party/soundtouch/`): Mozilla Public License 2.0. The
+  files are unmodified (<https://github.com/cutterbl/SoundTouchJS>).
+- **Alexandria font** (`music/fonts/`): SIL Open Font License 1.1.
 
 ## UVR-MDX-NET-Voc_FT
 

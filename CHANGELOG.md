@@ -5,6 +5,32 @@ All notable changes, newest first. Versions follow SemVer and stay equal in
 
 ## Unreleased
 
+## 0.2.1 (2026-12-05)
+
+### Added
+- Music remover in the browser extension (1.2.0): removes the music from YouTube videos as
+  they play and keeps the voices. On every video, or from the note button in the player.
+  With OneTap running and paired, the graphics card does it for better voices; without the
+  app, the browser does it by itself. The audio is never saved or uploaded. Based on
+  Musicless.
+- The extension's popup is in English and Bangla.
+
+## 0.2.0 (2026-12-05)
+
+### Added
+- Shield: covers people in pictures and videos, women by default, men too if you choose.
+  On screen it works in any program (browsers and video players by default), with a blur,
+  a mosaic, the background colour, black, white or your own colour, and it stays out of
+  screenshots and recordings. Turn it on from the new Shield page, the tray or
+  `Ctrl+Alt+B`. It uses Porda AI's model and runs on this PC, on the graphics card when
+  it can.
+- The browser extension (now "OneTap", 1.1.0) brings the Shield to web pages: pictures
+  stay blurred until checked, then people are covered; videos get covers that follow them.
+  It works without the app too, more slowly. Per-site off, and switches to hide short
+  videos (Shorts, Reels), ads, and Facebook's suggested posts.
+
+## 0.1.9 (2026-11-16)
+
 ## 0.1.8 (2026-11-06)
 
 ### Added

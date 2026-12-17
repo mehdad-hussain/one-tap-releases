@@ -1,0 +1,25 @@
+name: Bug report
+description: Something in OneTap or its browser extension does not work
+labels: [bug]
+body:
+  - type: input
+    id: version
+    attributes:
+      label: OneTap version
+      description: Shown in Diagnostics, at the bottom of the side bar.
+      placeholder: 0.2.1
+    validations:
+      required: true
+  - type: textarea
+    id: what
+    attributes:
+      label: What happened
+      description: What you did, what you expected, and what you saw instead.
+    validations:
+      required: true
+  - type: textarea
+    id: diagnostics
+    attributes:
+      label: Diagnostics
+      description: Diagnostics → Copy for bug report, pasted here. Check it for anything private first.
+      render: text
