@@ -68,6 +68,7 @@ installer is signed with the project's update key and verified before it is appl
 |---|---|
 | 🎙️ **Record audio** | Your mic and the meeting on two aligned tracks. Capture everything you hear, or one program such as Zoom, so notification sounds stay out. |
 | 🖥️ **Record screen** | A monitor or one window, at 30 or 60 fps. Pause and resume. New recordings are shrunk to AV1 in the background, about a sixth of the size. |
+| 🎥 **Camera bubble** | Your face in a corner of the screen while you record, like Loom: round or square, any size, with an optional blurred background. |
 | 📸 **Screenshots** | Whole screen, the front window, or a dragged region. Saved in the library and copied to the clipboard. |
 | 📝 **Meeting notes** | Transcript with speakers, a summary, decisions, action items and chapters. Export as Markdown or PDF. English, Bangla, or both in one meeting. |
 | 🗣️ **Dictation** | Hold a key in any app, speak, release. Fillers and false starts are cleaned up before pasting. Bangla or English. |
@@ -156,6 +157,7 @@ use of Downloads, fetching the YouTube downloader.
 | Screenshot a region | Ctrl+Alt+X | `onetap.exe --screenshot` |
 | Mic on or off | Ctrl+Alt+M | `onetap.exe --toggle-mic` |
 | Camera on or off | Ctrl+Alt+V | `onetap.exe --toggle-camera` |
+| Your camera on the screen (the bubble) | Ctrl+Alt+C | `onetap.exe --camera-bubble` |
 | Shield on or off | Ctrl+Alt+B | |
 | Dictate | Ctrl+Shift+Space | `onetap.exe --dictate` |
 | Open the window | Ctrl+Alt+L | `onetap.exe` |
@@ -179,6 +181,14 @@ recording. If OneTap is ended mid-recording, the recording is still saved.
 **Sharp** is full resolution at 60 fps. After you stop, OneTap re-encodes the video to
 AV1 at the same resolution. The original goes to the Recycle Bin only after the new
 file checks out. Turn this off under Settings → Recording.
+
+**Camera bubble.** Click **Show camera** (in the header or on the recording pill), or
+press Ctrl+Alt+C, to put your camera in a round window that stays on top. Recording
+never turns it on by itself. A monitor recording shows the bubble where you put it. A
+window recording places it in the bottom-left corner of the video when it is saved. Hover
+over the bubble to change its size, switch between a circle and a rounded square, blur
+the background, pick another camera, or close it. The blur runs on this PC. Closing the
+bubble turns the camera off.
 
 **Screenshots** can be the whole screen, the front window, or a dragged region. The
 region tool freezes the picture first. Esc cancels.

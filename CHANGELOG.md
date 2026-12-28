@@ -5,6 +5,14 @@ All notable changes, newest first. Versions follow SemVer and stay equal in
 
 ## Unreleased
 
+### Added
+- Camera bubble: **Show camera** (or `Ctrl+Alt+C`, or `onetap.exe --camera-bubble`) puts
+  your camera in a round window that stays on top, so a screen recording shows you
+  presenting. A monitor recording shows it where you put it; a window recording lays it
+  over the bottom-left corner when the video is saved. Three sizes, a circle or a rounded
+  square, a choice of camera, and a background blur that runs on this PC (MediaPipe's
+  selfie segmenter). Recording never turns the camera on by itself.
+
 ## 0.2.1 (2026-12-05)
 
 ### Added

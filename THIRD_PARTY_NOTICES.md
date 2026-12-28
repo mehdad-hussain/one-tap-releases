@@ -37,6 +37,13 @@ the `ort` crate (MIT or Apache-2.0, pyke.io), and use the DirectML that ships wi
 Windows. The browser extension ships ONNX Runtime Web (`browser-extension/ort/`, MIT,
 Microsoft).
 
+## MediaPipe and the selfie segmenter
+
+The camera bubble's background blur uses MediaPipe Tasks Vision (`@mediapipe/tasks-vision`,
+its Wasm included) and the MediaPipe Selfie Segmenter model (`src/assets/models/
+selfie_segmenter.tflite`), both by Google LLC under the Apache License 2.0
+(<https://www.apache.org/licenses/LICENSE-2.0>). They run on this PC; nothing is sent to Google.
+
 ## Porda AI model
 
 The Shield's people finder (`porda.onnx`) is the Porda AI model by hijam-git
