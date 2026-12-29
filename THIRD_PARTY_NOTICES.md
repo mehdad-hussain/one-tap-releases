@@ -44,12 +44,16 @@ its Wasm included) and the MediaPipe Selfie Segmenter model (`src/assets/models/
 selfie_segmenter.tflite`), both by Google LLC under the Apache License 2.0
 (<https://www.apache.org/licenses/LICENSE-2.0>). They run on this PC; nothing is sent to Google.
 
-## Signalsmith Stretch
+## Voice changer
 
-The voice changer's pitch shifter is `signalsmith-stretch-rust` (MIT,
-<https://github.com/SludgePhD/signalsmith-stretch-rust>), a Rust port of Signalsmith Stretch,
-copyright (c) 2022 Geraint Luff / Signalsmith Audio Ltd. VB-Cable (<https://www.vb-cable.com>, VB-Audio, donationware) is not included: OneTap
-downloads it from VB-Audio when you ask and opens its own installer.
+The voice changer's model is MeanVC2 by ASLP-lab (Apache License 2.0,
+<https://github.com/ASLP-lab/MeanVC2>), exported to ONNX. The code that runs it is adapted
+from FineVoice Changer (MIT, copyright (c) 2026 FineShare,
+<https://github.com/FineVoice/finevoice-changer>), itself ported from Voxel (MIT). The three
+voices are averages of several readers of LibriSpeech (CC BY 4.0,
+<https://www.openslr.org/12>), so each is nobody's own voice. VB-Cable
+(<https://www.vb-cable.com>, VB-Audio, donationware) is not included: OneTap downloads it
+from VB-Audio when you ask and opens its own installer.
 
 ## Porda AI model
 

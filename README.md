@@ -69,7 +69,7 @@ installer is signed with the project's update key and verified before it is appl
 | 🎙️ **Record audio** | Your mic and the meeting on two aligned tracks. Capture everything you hear, or one program such as Zoom, so notification sounds stay out. |
 | 🖥️ **Record screen** | A monitor or one window, at 30 or 60 fps. Pause and resume. New recordings are shrunk to AV1 in the background, about a sixth of the size. |
 | 🎥 **Camera bubble** | Your face in a corner of the screen while you record, like Loom: round or square, any size, with an optional blurred background. |
-| 🎭 **Voice changer** | Speak in a deeper, thinner or female voice in any meeting app, switched on with one button or hotkey. Needs the free VB-Cable. |
+| 🎭 **Voice changer** | Speak in a natural deep male, light male or female voice in any meeting app, made by a voice model on this PC, switched on with one button or hotkey. Needs the free VB-Cable. |
 | 📸 **Screenshots** | Whole screen, the front window, or a dragged region. Saved in the library and copied to the clipboard. |
 | 📝 **Meeting notes** | Transcript with speakers, a summary, decisions, action items and chapters. Export as Markdown or PDF. English, Bangla, or both in one meeting. |
 | 🗣️ **Dictation** | Hold a key in any app, speak, release. Fillers and false starts are cleaned up before pasting. Bangla or English. |
@@ -189,11 +189,13 @@ microphone by VB-Audio (donationware). Under Settings → Voice changer, click *
 VB-Cable**: OneTap downloads it from VB-Audio and opens its installer; click **Install
 Driver** there, then restart Windows. Choose **CABLE Output** as the microphone in
 Zoom, Meet or Teams. Then click **Voice changer** (in the header or on the recording
-pill), or press Ctrl+Alt+G: the meeting hears you in the voice picked under Settings →
-Voice changer (Normal, Deep, Thin or Female), about a tenth of a second late. **Hear
-myself** there plays the voice to your headphones to try it first. It never turns on by
-itself, and the meeting hears silence from the cable while it is off, so pick **Normal**
-to sound like yourself. A recording started while it is on keeps the changed voice.
+pill), or press Ctrl+Alt+G: the meeting hears you in the voice picked from the arrow
+beside that button or under Settings → Voice changer (My own voice, Deep male voice,
+Light male voice or Female voice), about a third of a second late. A voice model on this
+PC says your words again in that voice; nothing is uploaded. **Hear myself** in Settings
+plays the voice to your headphones to try it first. It never turns on by itself, and the
+meeting hears silence from the cable while it is off, so pick **My own voice** to sound
+like yourself. A recording started while it is on keeps the changed voice.
 
 **Camera bubble.** Click **Show camera** (in the header or on the recording pill), or
 press Ctrl+Alt+C, to put your camera in a round window that stays on top. Recording

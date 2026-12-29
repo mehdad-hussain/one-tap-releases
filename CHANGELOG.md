@@ -5,6 +5,18 @@ All notable changes, newest first. Versions follow SemVer and stay equal in
 
 ## Unreleased
 
+## 0.2.4 (2026-12-29)
+
+### Changed
+- Voice changer: the voices are now natural. A voice model on this PC (MeanVC2) says your
+  words again as a deep male, light male or female voice, in place of the pitch shifter.
+  About a third of a second of delay.
+- Voice changer: the header button has an arrow to pick the voice, and shows its name.
+
+### Fixed
+- Voice changer: after VB-Cable's setup, Windows no longer keeps the cable as its default
+  speaker and microphone; **Use my real devices** in Settings puts them back by hand.
+
 ## 0.2.3 (2026-12-29)
 
 ### Added
