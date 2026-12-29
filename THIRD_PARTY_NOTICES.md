@@ -48,8 +48,8 @@ selfie_segmenter.tflite`), both by Google LLC under the Apache License 2.0
 
 The voice changer's pitch shifter is `signalsmith-stretch-rust` (MIT,
 <https://github.com/SludgePhD/signalsmith-stretch-rust>), a Rust port of Signalsmith Stretch,
-copyright (c) 2022 Geraint Luff / Signalsmith Audio Ltd. VB-Cable (VB-Audio) is not
-included; you install it yourself.
+copyright (c) 2022 Geraint Luff / Signalsmith Audio Ltd. VB-Cable (<https://www.vb-cable.com>, VB-Audio, donationware) is not included: OneTap
+downloads it from VB-Audio when you ask and opens its own installer.
 
 ## Porda AI model
 

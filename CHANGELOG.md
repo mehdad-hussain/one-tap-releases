@@ -8,7 +8,8 @@ All notable changes, newest first. Versions follow SemVer and stay equal in
 ### Added
 - Voice changer: **Voice changer** (in the header, on the recording pill, `Ctrl+Alt+G` or
   `onetap.exe --voice-changer`) puts your microphone in a deep, thin or female voice and
-  plays it into VB-Cable, so a meeting app can use it as its microphone. **Hear myself**
+  plays it into VB-Cable, so a meeting app can use it as its microphone (**Install
+  VB-Cable** in Settings fetches it from VB-Audio and opens its installer). **Hear myself**
   (Settings → Voice changer) plays it to your speakers to try a voice first. A recording
   started while it is on keeps the changed voice. It never turns on by itself.
 

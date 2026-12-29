@@ -184,8 +184,10 @@ recording. If OneTap is ended mid-recording, the recording is still saved.
 AV1 at the same resolution. The original goes to the Recycle Bin only after the new
 file checks out. Turn this off under Settings → Recording.
 
-**Voice changer.** Install [VB-Cable](https://vb-audio.com/Cable/) once (free; it adds a
-virtual microphone), restart OneTap, and choose **CABLE Output** as the microphone in
+**Voice changer.** It needs [VB-Cable](https://vb-audio.com/Cable/), a free virtual
+microphone by VB-Audio (donationware). Under Settings → Voice changer, click **Install
+VB-Cable**: OneTap downloads it from VB-Audio and opens its installer; click **Install
+Driver** there, then restart Windows. Choose **CABLE Output** as the microphone in
 Zoom, Meet or Teams. Then click **Voice changer** (in the header or on the recording
 pill), or press Ctrl+Alt+G: the meeting hears you in the voice picked under Settings →
 Voice changer (Normal, Deep, Thin or Female), about a tenth of a second late. **Hear
