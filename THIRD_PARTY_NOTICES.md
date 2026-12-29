@@ -44,6 +44,13 @@ its Wasm included) and the MediaPipe Selfie Segmenter model (`src/assets/models/
 selfie_segmenter.tflite`), both by Google LLC under the Apache License 2.0
 (<https://www.apache.org/licenses/LICENSE-2.0>). They run on this PC; nothing is sent to Google.
 
+## Signalsmith Stretch
+
+The voice changer's pitch shifter is `signalsmith-stretch-rust` (MIT,
+<https://github.com/SludgePhD/signalsmith-stretch-rust>), a Rust port of Signalsmith Stretch,
+copyright (c) 2022 Geraint Luff / Signalsmith Audio Ltd. VB-Cable (VB-Audio) is not
+included; you install it yourself.
+
 ## Porda AI model
 
 The Shield's people finder (`porda.onnx`) is the Porda AI model by hijam-git

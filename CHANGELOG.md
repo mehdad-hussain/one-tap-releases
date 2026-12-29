@@ -6,6 +6,20 @@ All notable changes, newest first. Versions follow SemVer and stay equal in
 ## Unreleased
 
 ### Added
+- Voice changer: **Voice changer** (in the header, on the recording pill, `Ctrl+Alt+G` or
+  `onetap.exe --voice-changer`) puts your microphone in a deep, thin or female voice and
+  plays it into VB-Cable, so a meeting app can use it as its microphone. **Hear myself**
+  (Settings → Voice changer) plays it to your speakers to try a voice first. A recording
+  started while it is on keeps the changed voice. It never turns on by itself.
+
+### Fixed
+- Camera bubble: recording a monitor the bubble is not on now lays the camera over the
+  video, as a window recording does.
+- Camera bubble: the background blur keeps a face sharp in dim light, and costs less.
+
+## 0.2.2 (2026-12-28)
+
+### Added
 - Camera bubble: **Show camera** (or `Ctrl+Alt+C`, or `onetap.exe --camera-bubble`) puts
   your camera in a round window that stays on top, so a screen recording shows you
   presenting. A monitor recording shows it where you put it; a window recording lays it
