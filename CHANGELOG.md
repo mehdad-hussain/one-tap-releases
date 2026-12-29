@@ -5,6 +5,8 @@ All notable changes, newest first. Versions follow SemVer and stay equal in
 
 ## Unreleased
 
+## 0.2.3 (2026-12-29)
+
 ### Added
 - Voice changer: **Voice changer** (in the header, on the recording pill, `Ctrl+Alt+G` or
   `onetap.exe --voice-changer`) puts your microphone in a deep, thin or female voice and
