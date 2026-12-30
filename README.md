@@ -111,7 +111,7 @@ most of it also works when the app is not running.
 | 🎵 **Music remover** | Removes the music from YouTube videos as they play and keeps the voices. On every video, or only when you press the note button in the player. With OneTap running, the graphics card does the work for better voices; without it, the browser does it by itself. The audio is never saved or uploaded. |
 | 🛡️ **Shield** | Pictures stay blurred until they are checked, then the people in them are covered. Videos get covers that follow them. Turn it off for one site, and choose blur, mosaic or a colour. |
 | 🧹 **Tidy pages** | Hide short videos (YouTube Shorts, Reels), hide ads on YouTube, Facebook and Instagram, and clean suggested posts out of the Facebook feed. |
-| ⬇️ **Downloads** | Right-click a link and pick **Download with OneTap**. The browser's own downloads can go to OneTap too. |
+| ⬇️ **Downloads** | Right-click a link and pick **Download with OneTap**. On YouTube, the download button in the player saves the video you are watching in the quality you pick. The browser's own downloads can go to OneTap too; a file that a site only gives to the browser itself stays with the browser. |
 
 **Install it:**
 

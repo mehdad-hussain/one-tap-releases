@@ -1,6 +1,6 @@
 # OneTap features
 
-What the app does in the current build (0.2.1, browser extension 1.2.0). The [README](../README.md) is the guide
+What the app does in the current build (0.2.1, browser extension 1.3.0). The [README](../README.md) is the guide
 for people installing it. This page is the feature list those docs are written from.
 
 OneTap is a Windows tray app. Closing the window leaves it running. Quit from the tray
@@ -136,7 +136,7 @@ Saved under `Downloads\OneTap` unless you pick another folder.
 | Queue | A limit on how many run at once, a speed cap, and Cancel. |
 | Sort | Finished files can go into Video, Music, Compressed, Documents, Programs or Pictures. |
 | Clipboard | Copy a file link or a magnet and OneTap offers to download it. |
-| Browser | A Chrome or Edge extension, loaded unpacked from the folder in Settings. Pair it with the code OneTap shows. It adds **Download with OneTap** and can catch browser downloads. The same extension carries the Shield and the music remover. |
+| Browser | A Chrome or Edge extension, loaded unpacked from the folder in Settings. Pair it with the code OneTap shows. It adds **Download with OneTap**, a download button in YouTube's player (1080p, 720p, 480p, 360p or sound only, for the video being watched) and can catch browser downloads; one that the site refuses to OneTap within 3 seconds (a login or bot check) stays with the browser. The same extension carries the Shield and the music remover. |
 | Virus check | Off, Microsoft Defender, or another scanner's command line. |
 
 Download only what you have the right to save.

@@ -5,6 +5,20 @@ All notable changes, newest first. Versions follow SemVer and stay equal in
 
 ## Unreleased
 
+## 0.2.5 (2026-12-30)
+
+### Added
+- Browser extension (1.3.0): a download button in YouTube's player. Pick 1080p, 720p, 480p,
+  360p or sound only, and OneTap downloads the video you are watching.
+
+### Fixed
+- Voice changer: starting it twice at once (a double click, or the button and the hotkey)
+  no longer leaves a second changer running, heard as an echo in meetings and recordings.
+- Downloads: when a site only serves the browser itself (a file behind a login, such as a
+  video made in a chat), the browser now keeps the download instead of OneTap failing with
+  "status=403".
+- Downloads: **Retry** clicked twice no longer says "GID … is not found".
+
 ## 0.2.4 (2026-12-29)
 
 ### Changed
