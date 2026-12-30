@@ -5,6 +5,13 @@ All notable changes, newest first. Versions follow SemVer and stay equal in
 
 ## Unreleased
 
+## 0.2.6 (2026-12-30)
+
+### Changed
+- Voice changer: a switch in the sidebar, beside Microphone and Camera. While it is on, the
+  switch and the header button show the voice in use with a pulsing mark, and both are
+  disabled for the moment it takes to start or stop.
+
 ## 0.2.5 (2026-12-30)
 
 ### Added
